@@ -1,0 +1,4 @@
+; Copy to userlist.txt and fill in the SCRAM hash. Never commit the real file.
+; Generate a hash with: psql -At -c "SELECT rolpassword FROM pg_authid WHERE rolname='volunteer';"
+"volunteer" "SCRAM-SHA-256$4096:REPLACE_WITH_SALT$REPLACE_WITH_STORED_KEY:REPLACE_WITH_SERVER_KEY"
+"volunteer_ops" "SCRAM-SHA-256$4096:REPLACE_WITH_SALT$REPLACE_WITH_STORED_KEY:REPLACE_WITH_SERVER_KEY"
